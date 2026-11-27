@@ -11,3 +11,5 @@ I took AP Computer Science Principles for the 2026-2027 academic school year as 
 **02 -** *Random Number Guessing Game:*  November 14th, 2026 @ 3:56pm
 
 **03 -** *Streaming Service Selector:*  November 26th, 2026 @ 6:47pm
+
+**04 -** *Four Function Calculator:*  November 26th, 2026 @ 7:27pm
