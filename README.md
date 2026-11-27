@@ -13,3 +13,6 @@ I took AP Computer Science Principles for the 2026-2027 academic school year as 
 **03 -** *Streaming Service Selector:*  November 26th, 2026 @ 6:47pm
 
 **04 -** *Four Function Calculator:*  November 26th, 2026 @ 7:27pm
+
+## Disclaimer
+I am not affiliated with College Board. This project is intended to be a side project and as such is not affiliated with any of the above organizations.
