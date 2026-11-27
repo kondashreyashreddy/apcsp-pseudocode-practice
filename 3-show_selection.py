@@ -1,169 +1,137 @@
-ui <- 0
-n <- 0
-biryani <- 0
+service <- 0
+show <- 0
+selection <- 0
 
-REPEAT UNTIL(ui > 0)
+REPEAT UNTIL((service > 0) AND (service < 4))
 {
-    REPEAT UNTIL(ui < 4)
-    {
-        DISPLAY("Chose a streaming service:")
-        DISPLAY("1. Netflix")
-        DISPLAY("2. Crunchyroll")
-        DISPLAY("3. YouTube")
-        ui <- INPUT()
-    }
+    DISPLAY("Choose a streaming service:")
+    DISPLAY("1. Netflix")
+    DISPLAY("2. Crunchyroll")
+    DISPLAY("3. YouTube")
+    service <- INPUT()
 }
 
-
-IF(ui = 1)
+IF(service = 1)
 {
-    REPEAT UNTIL(n > 10)
+    REPEAT UNTIL((show > 10) AND (show < 14))
     {
-        REPEAT UNTIL(n < 14)
-        {
-            DISPLAY("Choose an show: ")
-            DISPLAY("11. Jujutsu Kaisen")
-            DISPLAY("12. Demon Slayer: Kimetsu no Yaiba")
-            DISPLAY("13. Sakamoto Days")
-            n <- INPUT()
-        }
+        DISPLAY("Choose a show:")
+        DISPLAY("11. Jujutsu Kaisen")
+        DISPLAY("12. Demon Slayer: Kimetsu no Yaiba")
+        DISPLAY("13. Sakamoto Days")
+        show <- INPUT()
     }
 }
 ELSE
 {
-    IF(ui = 2)
+    IF(service = 2)
     {
-        REPEAT UNTIL(n > 20)
+        REPEAT UNTIL((show > 20) AND (show < 24))
         {
-            REPEAT UNTIL(n < 24)
-            {
-                DISPLAY("Choose a show: ")
-                DISPLAY("21. One Piece")
-                DISPLAY("22. Frieren")
-                DISPLAY("23. Spy x Family")
-                n <- INPUT()
-            }
+            DISPLAY("Choose a show:")
+            DISPLAY("21. One Piece")
+            DISPLAY("22. Frieren")
+            DISPLAY("23. Spy x Family")
+            show <- INPUT()
         }
     }
     ELSE
     {
-        REPEAT UNTIL(n > 30)
+        REPEAT UNTIL((show > 30) AND (show < 32))
         {
-            REPEAT UNTIL(n < 32)
-            {
-                DISPLAY("Chose a show: ")
-                DISPLAY("31. Chainsaw Man")
-                n <- INPUT()
-            }
+            DISPLAY("Choose a show:")
+            DISPLAY("31. Chainsaw Man")
+            show <- INPUT()
         }
     }
 }
 
-IF(n = 11)
+IF(show = 11)
 {
-    REPEAT UNTIL(biryani > 0)
+    REPEAT UNTIL((selection > 0) AND (selection < 6))
     {
-        REPEAT UNTIL(biryani < 6)
-        {
-            DISPLAY("Chose a season")
-            DISPLAY("1. Season 1")
-            DISPLAY("2. JJK 0 - Movie")
-            DISPLAY("3. Hidden Inventory - Movie")
-            DISPLAY("4. Season 2 (Hidden Inventory + Shibuya Incident)")
-            DISPLAY("5. Season 3 (Culling Game Part 1)")
-            biryani <- INPUT()
-        }
+        DISPLAY("Choose a season:")
+        DISPLAY("1. Season 1")
+        DISPLAY("2. JJK 0 - Movie")
+        DISPLAY("3. Hidden Inventory - Movie")
+        DISPLAY("4. Season 2 (Hidden Inventory + Shibuya Incident)")
+        DISPLAY("5. Season 3 (Culling Game Part 1)")
+        selection <- INPUT()
     }
 }
 ELSE
 {
-    IF(n = 12)
+    IF(show = 12)
     {
-        REPEAT UNTIL(biryani > 0)
+        REPEAT UNTIL((selection > 0) AND (selection < 7))
         {
-            REPEAT UNTIL(biryani < 7)
-            DISPLAY("Chose a season")
+            DISPLAY("Choose a season:")
             DISPLAY("1. Season 1")
             DISPLAY("2. Mugen Train - Movie")
             DISPLAY("3. Season 2 - Entertainment District")
             DISPLAY("4. Season 3 - Swordsmith Village")
             DISPLAY("5. Season 4 - Hashira Training")
             DISPLAY("6. Infinity Castle Part 1 - Movie")
-            biryani <- INPUT()
+            selection <- INPUT()
         }
     }
     ELSE
     {
-        IF(n = 13)
+        IF(show = 13)
         {
-            REPEAT UNTIL(biryani > 0)
+            REPEAT UNTIL((selection > 0) AND (selection < 3))
             {
-                REPEAT UNTIL(biryani < 3)
-                {
-                    DISPLAY("Chose a season")
-                    DISPLAY("1. Season 1 Part 1")
-                    DISPLAY("2. Season 1 Part 2")
-                    biryani <- INPUT()
-                }
+                DISPLAY("Choose a season:")
+                DISPLAY("1. Season 1 Part 1")
+                DISPLAY("2. Season 1 Part 2")
+                selection <- INPUT()
             }
         }
         ELSE
         {
-            IF(n = 21)
+            IF(show = 21)
             {
-                REPEAT UNTIL(biryani > 0)
+                REPEAT UNTIL((selection > 0) AND (selection < 1181))
                 {
-                    REPEAT UNTIL(biryani < 1181)
-                    {
-                        DISPLAY("Chose an episode (1-1180)")
-                        biryani <- INPUT()
-                    }
+                    DISPLAY("Choose an episode (1-1180):")
+                    selection <- INPUT()
                 }
             }
             ELSE
             {
-                IF(n = 22)
+                IF(show = 22)
                 {
-                    REPEAT UNTIL(biryani > 0)
+                    REPEAT UNTIL((selection > 0) AND (selection < 3))
                     {
-                        REPEAT UNTIL(biryani < 3)
-                        {
-                            DISPLAY("Chose a season")
-                            DISPLAY("1. Season 1")
-                            DISPLAY("2. Season 2")
-                            biryani <- INPUT()
-                        }
+                        DISPLAY("Choose a season:")
+                        DISPLAY("1. Season 1")
+                        DISPLAY("2. Season 2")
+                        selection <- INPUT()
                     }
                 }
                 ELSE
                 {
-                    IF(n = 23)
+                    IF(show = 23)
                     {
-                        REPEAT UNTIL(biryani > 0)
+                        REPEAT UNTIL((selection > 0) AND (selection < 6))
                         {
-                            REPEAT UNTIL(biryani < 5)
-                            {
-                                DISPLAY("Chose a season")
-                                DISPLAY("1. Season 1 Part 1")
-                                DISPLAY("2. Season 1 Part 2")
-                                DISPLAY("3. Season 2")
-                                DISPLAY("4. Code White - Movie")
-                                DISPLAY("5. Season 3")
-                                biryani <- INPUT()
-                            }
+                            DISPLAY("Choose a season:")
+                            DISPLAY("1. Season 1 Part 1")
+                            DISPLAY("2. Season 1 Part 2")
+                            DISPLAY("3. Season 2")
+                            DISPLAY("4. Code White - Movie")
+                            DISPLAY("5. Season 3")
+                            selection <- INPUT()
                         }
                     }
                     ELSE
                     {
-                        REPEAT UNTIL(biryani > 0)
+                        REPEAT UNTIL((selection > 0) AND (selection < 3))
                         {
-                            REPEAT UNTIL(biryani > 3)
-                            {
-                                DISPLAY("Chose a season")
-                                DISPLAY("1. Season 1")
-                                DISPLAY("2. Reze Arc - Movie")
-                                biryani <- INPUT()
-                            }
+                            DISPLAY("Choose a season:")
+                            DISPLAY("1. Season 1")
+                            DISPLAY("2. Reze Arc - Movie")
+                            selection <- INPUT()
                         }
                     }
                 }
@@ -172,4 +140,4 @@ ELSE
     }
 }
 
-DISPLAY("Now showing your selected anime and episode.")
+DISPLAY("Now showing your selected anime and episode."
